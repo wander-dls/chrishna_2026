@@ -1,10 +1,13 @@
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
-import { Badge } from "@/components/ui/badge"
+import { formatDate } from "@/lib/formatDate"
 
-import { RECENT_INQUIRIES } from "@/constants/dashboard"
+import InquiryStatusBadge from "./InquryStatusBadge"
 
-export default function RecentInquiries() {
+// types
+import type { RecentInquiriesProps } from "@/types/dashboard"
+
+export default function RecentInquiries( { inquiries }: RecentInquiriesProps) {
     return (
         <Card>
             <CardHeader>
@@ -19,20 +22,21 @@ export default function RecentInquiries() {
                             <TableHead>Email</TableHead>
                             <TableHead>Service</TableHead>
                             <TableHead>Status</TableHead>
+                            <TableHead>Submitted</TableHead>
                         </TableRow>
                     </TableHeader>
 
                     <TableBody>
                         {
-                            RECENT_INQUIRIES.map(({id, name, email, service, status}) => (
-                                <TableRow key={id}>
+                           inquiries.map(({id, name, email, service, status, createdAt}) => (
+                               <TableRow key={id} >
                                     <TableCell>{name}</TableCell>
                                     <TableCell>{email}</TableCell>
-                                    <TableCell>{service}</TableCell>
-                                    <TableCell>{status}</TableCell>
-                                </TableRow>
-                            ))
-                        }
+                                    <TableCell>{service ?? "-"}</TableCell>
+                                    <TableCell>{ <InquiryStatusBadge status={status}/> }</TableCell>
+                                    <TableCell>{ formatDate(createdAt)}</TableCell>
+                               </TableRow>
+                        ))}
                     </TableBody>
                 </Table>
             </CardContent>
