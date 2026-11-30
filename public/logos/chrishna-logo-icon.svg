@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Chrishna Photography emblem</title>
+  <desc id="desc">A minimal luxury photography emblem with a circular lens and aperture blades.</desc>
+  <g fill="none" stroke="#222222" stroke-width="3">
+    <circle cx="120" cy="120" r="92"/>
+    <circle cx="120" cy="120" r="70" stroke="#B49A7A" stroke-width="1.8"/>
+  </g>
+  <g fill="#B49A7A">
+    <path d="M120 68 L153 87 L144 119 L120 132 L96 119 L87 87 Z" opacity="0.95"/>
+    <path d="M120 68 L153 87 L144 119 L120 132 L96 119 L87 87 Z" transform="rotate(60 120 120)" opacity="0.95"/>
+    <path d="M120 68 L153 87 L144 119 L120 132 L96 119 L87 87 Z" transform="rotate(120 120 120)" opacity="0.95"/>
+    <path d="M120 68 L153 87 L144 119 L120 132 L96 119 L87 87 Z" transform="rotate(180 120 120)" opacity="0.95"/>
+    <path d="M120 68 L153 87 L144 119 L120 132 L96 119 L87 87 Z" transform="rotate(240 120 120)" opacity="0.95"/>
+    <path d="M120 68 L153 87 L144 119 L120 132 L96 119 L87 87 Z" transform="rotate(300 120 120)" opacity="0.95"/>
+  </g>
+  <circle cx="120" cy="120" r="28" fill="#F8F7F4" stroke="#222222" stroke-width="2.4"/>
+  <circle cx="120" cy="120" r="8" fill="#B49A7A"/>
+</svg>

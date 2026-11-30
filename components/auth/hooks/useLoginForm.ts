@@ -11,7 +11,7 @@ interface UseLoginFormOptions {
 }
 
 export function useLoginForm({
-  redirectTo = "/admin",
+  redirectTo = "/app/(auth)/admin",
 }: UseLoginFormOptions = {}) {
   const router = useRouter();
 
@@ -40,23 +40,26 @@ export function useLoginForm({
         email: normalizedEmail,
         password,
         redirect: false,
-        redirectTo
       })
+
+      console.log("Sign-in results: ", result)
 
       if(!result?.ok || result.error) {
         setError(AUTH_MESSAGES.INVALID_CREDENTIALS) 
         return
       }
 
-      router.push(result.url ?? redirectTo)
+      router.push(redirectTo)
       router.refresh()
     } catch {
       setError(AUTH_MESSAGES.GENERIC_ERROR)
     } finally {
       setIsSubmitting(false)
     }
+  }
 
-    if(isSubmitting) return
+  function handleShowPassword() {
+    setShowPassword(!showPassword)
   }
 
   return {
@@ -68,7 +71,8 @@ export function useLoginForm({
     setShowPassword,
     isSubmitting,
     error,
-    handleSubmit
+    handleSubmit,
+    handleShowPassword
 
   }
 }

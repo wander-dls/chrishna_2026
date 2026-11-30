@@ -1,7 +1,7 @@
 export const AUTH_ROUTES = {
   ADMIN_LOGIN: "/admin/login",
   CLIENT_LOGIN: "/client/login",
-  ADMIN_DASJBOARD: "/admin",
+  ADMIN_DASHBOARD: "/admin",
   CLIENT_DASHBOARD: "/client",
 } as const;
 

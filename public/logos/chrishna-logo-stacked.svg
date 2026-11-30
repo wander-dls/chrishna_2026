@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 480" role="img" aria-labelledby="title desc">
+  <title id="title">Chrishna Photography stacked logo</title>
+  <desc id="desc">A centered emblem and elegant stacked wordmark for Chrishna Photography.</desc>
+  <g transform="translate(140 22)">
+    <circle cx="120" cy="120" r="92" fill="none" stroke="#222222" stroke-width="3"/>
+    <circle cx="120" cy="120" r="70" fill="none" stroke="#B49A7A" stroke-width="2"/>
+    <g fill="#B49A7A">
+      <path id="blade" d="M120 68 L153 87 L144 119 L120 132 L96 119 L87 87 Z"/>
+      <use href="#blade" transform="rotate(60 120 120)"/>
+      <use href="#blade" transform="rotate(120 120 120)"/>
+      <use href="#blade" transform="rotate(180 120 120)"/>
+      <use href="#blade" transform="rotate(240 120 120)"/>
+      <use href="#blade" transform="rotate(300 120 120)"/>
+    </g>
+    <circle cx="120" cy="120" r="28" fill="#F8F7F4" stroke="#222222" stroke-width="2.4"/>
+    <circle cx="120" cy="120" r="8" fill="#B49A7A"/>
+  </g>
+  <text x="260" y="305" text-anchor="middle" fill="#222222" font-family="Didot, Bodoni 72, Georgia, serif" font-size="66" letter-spacing="1.5">Chrishna</text>
+  <line x1="105" y1="330" x2="415" y2="330" stroke="#B49A7A" stroke-width="1.5"/>
+  <text x="260" y="371" text-anchor="middle" fill="#777777" font-family="Helvetica Neue, Arial, sans-serif" font-size="20" letter-spacing="8">PHOTOGRAPHY</text>
+</svg>

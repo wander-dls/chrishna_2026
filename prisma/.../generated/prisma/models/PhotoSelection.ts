@@ -454,10 +454,6 @@ export type PhotoSelectionUncheckedUpdateOneWithoutPhotoNestedInput = {
   update?: Prisma.XOR<Prisma.XOR<Prisma.PhotoSelectionUpdateToOneWithWhereWithoutPhotoInput, Prisma.PhotoSelectionUpdateWithoutPhotoInput>, Prisma.PhotoSelectionUncheckedUpdateWithoutPhotoInput>
 }
 
-export type EnumInquiryStatusFieldUpdateOperationsInput = {
-  set?: $Enums.InquiryStatus
-}
-
 export type PhotoSelectionCreateWithoutPhotoInput = {
   id?: string
   name: string
