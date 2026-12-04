@@ -1,9 +1,13 @@
+import Navigation from '@/app/(website)/components/Navigation/Navigation'
+import Footer from '@/app/(website)/components/Footer/Footer'
+
 function layout({ children }: { children: React.ReactNode}) {
   return (
-    <div>
-      <h1>Website&apos;s Layout</h1>
+    <>
+      <Navigation />
       <div>{children}</div>
-    </div>
+      <Footer />
+    </>
   )
 }
 export default layout

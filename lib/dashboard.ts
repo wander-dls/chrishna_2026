@@ -1,5 +1,4 @@
 import { prisma } from "@/lib/prisma"
-import { Inquiry } from "@/prisma/.../generated/prisma/client"
 
 // types
 import type { DashboardStats } from "@/types/dashboard"

@@ -1,10 +1,11 @@
+export const instant = false
+
 import type { ReactNode } from "react"
 import { logout } from "../(auth)/admin/actions/actions"
 import { Button } from "@/components/ui/button"
 import { auth } from "@/lib/auth"
 import { redirect } from "next/navigation"
 
-export const instant = false 
 
 export default async function AdminLayout({ children, }: { children: ReactNode }){
 

@@ -3,6 +3,8 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@
 import { formatDate } from "@/lib/formatDate"
 
 import InquiryStatusBadge from "./InquryStatusBadge"
+import Link from "next/link"
+
 
 // types
 import type { RecentInquiriesProps } from "@/types/dashboard"
@@ -30,7 +32,9 @@ export default function RecentInquiries( { inquiries }: RecentInquiriesProps) {
                         {
                            inquiries.map(({id, name, email, service, status, createdAt}) => (
                                <TableRow key={id} >
-                                    <TableCell>{name}</TableCell>
+                                    <TableCell>
+                                        <Link href={`/admin/inquiries/${id}`} className="font-medium hover:underline">{name}</Link>
+                                    </TableCell>
                                     <TableCell>{email}</TableCell>
                                     <TableCell>{service ?? "-"}</TableCell>
                                     <TableCell>{ <InquiryStatusBadge status={status}/> }</TableCell>

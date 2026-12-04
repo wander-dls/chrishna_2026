@@ -1,9 +1,9 @@
+export const instant = false
+
 import  StatCard from "./components/StatCard"
 import RecentInquiries from "./components/RecentInquiries"
 import { getDashboardStats, getRecentInquiries } from "@/lib/dashboard"
 import { DASHBOARD_STATS } from "@/constants/dashboard"
-
-export const instant = false
 
 async function AdminDashboardPage() {
 
