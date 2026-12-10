@@ -43,6 +43,7 @@ export type GalleryMinAggregateOutputType = {
   status: $Enums.GalleryStatus | null
   coverImgUrl: string | null
   isFeatured: boolean | null
+  isPublic: boolean | null
   sortOrder: number | null
   publishedAt: Date | null
   createdAt: Date | null
@@ -58,6 +59,7 @@ export type GalleryMaxAggregateOutputType = {
   status: $Enums.GalleryStatus | null
   coverImgUrl: string | null
   isFeatured: boolean | null
+  isPublic: boolean | null
   sortOrder: number | null
   publishedAt: Date | null
   createdAt: Date | null
@@ -73,6 +75,7 @@ export type GalleryCountAggregateOutputType = {
   status: number
   coverImgUrl: number
   isFeatured: number
+  isPublic: number
   sortOrder: number
   publishedAt: number
   createdAt: number
@@ -98,6 +101,7 @@ export type GalleryMinAggregateInputType = {
   status?: true
   coverImgUrl?: true
   isFeatured?: true
+  isPublic?: true
   sortOrder?: true
   publishedAt?: true
   createdAt?: true
@@ -113,6 +117,7 @@ export type GalleryMaxAggregateInputType = {
   status?: true
   coverImgUrl?: true
   isFeatured?: true
+  isPublic?: true
   sortOrder?: true
   publishedAt?: true
   createdAt?: true
@@ -128,6 +133,7 @@ export type GalleryCountAggregateInputType = {
   status?: true
   coverImgUrl?: true
   isFeatured?: true
+  isPublic?: true
   sortOrder?: true
   publishedAt?: true
   createdAt?: true
@@ -230,6 +236,7 @@ export type GalleryGroupByOutputType = {
   status: $Enums.GalleryStatus
   coverImgUrl: string | null
   isFeatured: boolean
+  isPublic: boolean
   sortOrder: number
   publishedAt: Date | null
   createdAt: Date
@@ -268,6 +275,7 @@ export type GalleryWhereInput = {
   status?: Prisma.EnumGalleryStatusFilter<"Gallery"> | $Enums.GalleryStatus
   coverImgUrl?: Prisma.StringNullableFilter<"Gallery"> | string | null
   isFeatured?: Prisma.BoolFilter<"Gallery"> | boolean
+  isPublic?: Prisma.BoolFilter<"Gallery"> | boolean
   sortOrder?: Prisma.IntFilter<"Gallery"> | number
   publishedAt?: Prisma.DateTimeNullableFilter<"Gallery"> | Date | string | null
   createdAt?: Prisma.DateTimeFilter<"Gallery"> | Date | string
@@ -284,6 +292,7 @@ export type GalleryOrderByWithRelationInput = {
   status?: Prisma.SortOrder
   coverImgUrl?: Prisma.SortOrderInput | Prisma.SortOrder
   isFeatured?: Prisma.SortOrder
+  isPublic?: Prisma.SortOrder
   sortOrder?: Prisma.SortOrder
   publishedAt?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
@@ -303,6 +312,7 @@ export type GalleryWhereUniqueInput = Prisma.AtLeast<{
   status?: Prisma.EnumGalleryStatusFilter<"Gallery"> | $Enums.GalleryStatus
   coverImgUrl?: Prisma.StringNullableFilter<"Gallery"> | string | null
   isFeatured?: Prisma.BoolFilter<"Gallery"> | boolean
+  isPublic?: Prisma.BoolFilter<"Gallery"> | boolean
   sortOrder?: Prisma.IntFilter<"Gallery"> | number
   publishedAt?: Prisma.DateTimeNullableFilter<"Gallery"> | Date | string | null
   createdAt?: Prisma.DateTimeFilter<"Gallery"> | Date | string
@@ -319,6 +329,7 @@ export type GalleryOrderByWithAggregationInput = {
   status?: Prisma.SortOrder
   coverImgUrl?: Prisma.SortOrderInput | Prisma.SortOrder
   isFeatured?: Prisma.SortOrder
+  isPublic?: Prisma.SortOrder
   sortOrder?: Prisma.SortOrder
   publishedAt?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
@@ -342,6 +353,7 @@ export type GalleryScalarWhereWithAggregatesInput = {
   status?: Prisma.EnumGalleryStatusWithAggregatesFilter<"Gallery"> | $Enums.GalleryStatus
   coverImgUrl?: Prisma.StringNullableWithAggregatesFilter<"Gallery"> | string | null
   isFeatured?: Prisma.BoolWithAggregatesFilter<"Gallery"> | boolean
+  isPublic?: Prisma.BoolWithAggregatesFilter<"Gallery"> | boolean
   sortOrder?: Prisma.IntWithAggregatesFilter<"Gallery"> | number
   publishedAt?: Prisma.DateTimeNullableWithAggregatesFilter<"Gallery"> | Date | string | null
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"Gallery"> | Date | string
@@ -357,6 +369,7 @@ export type GalleryCreateInput = {
   status?: $Enums.GalleryStatus
   coverImgUrl?: string | null
   isFeatured?: boolean
+  isPublic?: boolean
   sortOrder?: number
   publishedAt?: Date | string | null
   createdAt?: Date | string
@@ -373,6 +386,7 @@ export type GalleryUncheckedCreateInput = {
   status?: $Enums.GalleryStatus
   coverImgUrl?: string | null
   isFeatured?: boolean
+  isPublic?: boolean
   sortOrder?: number
   publishedAt?: Date | string | null
   createdAt?: Date | string
@@ -389,6 +403,7 @@ export type GalleryUpdateInput = {
   status?: Prisma.EnumGalleryStatusFieldUpdateOperationsInput | $Enums.GalleryStatus
   coverImgUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   isFeatured?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  isPublic?: Prisma.BoolFieldUpdateOperationsInput | boolean
   sortOrder?: Prisma.IntFieldUpdateOperationsInput | number
   publishedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -405,6 +420,7 @@ export type GalleryUncheckedUpdateInput = {
   status?: Prisma.EnumGalleryStatusFieldUpdateOperationsInput | $Enums.GalleryStatus
   coverImgUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   isFeatured?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  isPublic?: Prisma.BoolFieldUpdateOperationsInput | boolean
   sortOrder?: Prisma.IntFieldUpdateOperationsInput | number
   publishedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -421,6 +437,7 @@ export type GalleryCreateManyInput = {
   status?: $Enums.GalleryStatus
   coverImgUrl?: string | null
   isFeatured?: boolean
+  isPublic?: boolean
   sortOrder?: number
   publishedAt?: Date | string | null
   createdAt?: Date | string
@@ -436,6 +453,7 @@ export type GalleryUpdateManyMutationInput = {
   status?: Prisma.EnumGalleryStatusFieldUpdateOperationsInput | $Enums.GalleryStatus
   coverImgUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   isFeatured?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  isPublic?: Prisma.BoolFieldUpdateOperationsInput | boolean
   sortOrder?: Prisma.IntFieldUpdateOperationsInput | number
   publishedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -451,6 +469,7 @@ export type GalleryUncheckedUpdateManyInput = {
   status?: Prisma.EnumGalleryStatusFieldUpdateOperationsInput | $Enums.GalleryStatus
   coverImgUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   isFeatured?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  isPublic?: Prisma.BoolFieldUpdateOperationsInput | boolean
   sortOrder?: Prisma.IntFieldUpdateOperationsInput | number
   publishedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -466,6 +485,7 @@ export type GalleryCountOrderByAggregateInput = {
   status?: Prisma.SortOrder
   coverImgUrl?: Prisma.SortOrder
   isFeatured?: Prisma.SortOrder
+  isPublic?: Prisma.SortOrder
   sortOrder?: Prisma.SortOrder
   publishedAt?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
@@ -485,6 +505,7 @@ export type GalleryMaxOrderByAggregateInput = {
   status?: Prisma.SortOrder
   coverImgUrl?: Prisma.SortOrder
   isFeatured?: Prisma.SortOrder
+  isPublic?: Prisma.SortOrder
   sortOrder?: Prisma.SortOrder
   publishedAt?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
@@ -500,6 +521,7 @@ export type GalleryMinOrderByAggregateInput = {
   status?: Prisma.SortOrder
   coverImgUrl?: Prisma.SortOrder
   isFeatured?: Prisma.SortOrder
+  isPublic?: Prisma.SortOrder
   sortOrder?: Prisma.SortOrder
   publishedAt?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
@@ -554,6 +576,7 @@ export type GalleryCreateWithoutPhotosInput = {
   status?: $Enums.GalleryStatus
   coverImgUrl?: string | null
   isFeatured?: boolean
+  isPublic?: boolean
   sortOrder?: number
   publishedAt?: Date | string | null
   createdAt?: Date | string
@@ -569,6 +592,7 @@ export type GalleryUncheckedCreateWithoutPhotosInput = {
   status?: $Enums.GalleryStatus
   coverImgUrl?: string | null
   isFeatured?: boolean
+  isPublic?: boolean
   sortOrder?: number
   publishedAt?: Date | string | null
   createdAt?: Date | string
@@ -600,6 +624,7 @@ export type GalleryUpdateWithoutPhotosInput = {
   status?: Prisma.EnumGalleryStatusFieldUpdateOperationsInput | $Enums.GalleryStatus
   coverImgUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   isFeatured?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  isPublic?: Prisma.BoolFieldUpdateOperationsInput | boolean
   sortOrder?: Prisma.IntFieldUpdateOperationsInput | number
   publishedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -615,6 +640,7 @@ export type GalleryUncheckedUpdateWithoutPhotosInput = {
   status?: Prisma.EnumGalleryStatusFieldUpdateOperationsInput | $Enums.GalleryStatus
   coverImgUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   isFeatured?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  isPublic?: Prisma.BoolFieldUpdateOperationsInput | boolean
   sortOrder?: Prisma.IntFieldUpdateOperationsInput | number
   publishedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
@@ -661,6 +687,7 @@ export type GallerySelect<ExtArgs extends runtime.Types.Extensions.InternalArgs 
   status?: boolean
   coverImgUrl?: boolean
   isFeatured?: boolean
+  isPublic?: boolean
   sortOrder?: boolean
   publishedAt?: boolean
   createdAt?: boolean
@@ -678,6 +705,7 @@ export type GallerySelectCreateManyAndReturn<ExtArgs extends runtime.Types.Exten
   status?: boolean
   coverImgUrl?: boolean
   isFeatured?: boolean
+  isPublic?: boolean
   sortOrder?: boolean
   publishedAt?: boolean
   createdAt?: boolean
@@ -693,6 +721,7 @@ export type GallerySelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Exten
   status?: boolean
   coverImgUrl?: boolean
   isFeatured?: boolean
+  isPublic?: boolean
   sortOrder?: boolean
   publishedAt?: boolean
   createdAt?: boolean
@@ -708,13 +737,14 @@ export type GallerySelectScalar = {
   status?: boolean
   coverImgUrl?: boolean
   isFeatured?: boolean
+  isPublic?: boolean
   sortOrder?: boolean
   publishedAt?: boolean
   createdAt?: boolean
   updatedAt?: boolean
 }
 
-export type GalleryOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "title" | "slug" | "description" | "category" | "status" | "coverImgUrl" | "isFeatured" | "sortOrder" | "publishedAt" | "createdAt" | "updatedAt", ExtArgs["result"]["gallery"]>
+export type GalleryOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "title" | "slug" | "description" | "category" | "status" | "coverImgUrl" | "isFeatured" | "isPublic" | "sortOrder" | "publishedAt" | "createdAt" | "updatedAt", ExtArgs["result"]["gallery"]>
 export type GalleryInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   photos?: boolean | Prisma.Gallery$photosArgs<ExtArgs>
   _count?: boolean | Prisma.GalleryCountOutputTypeDefaultArgs<ExtArgs>
@@ -736,6 +766,7 @@ export type $GalleryPayload<ExtArgs extends runtime.Types.Extensions.InternalArg
     status: $Enums.GalleryStatus
     coverImgUrl: string | null
     isFeatured: boolean
+    isPublic: boolean
     sortOrder: number
     publishedAt: Date | null
     createdAt: Date
@@ -1172,6 +1203,7 @@ export interface GalleryFieldRefs {
   readonly status: Prisma.FieldRef<"Gallery", 'GalleryStatus'>
   readonly coverImgUrl: Prisma.FieldRef<"Gallery", 'String'>
   readonly isFeatured: Prisma.FieldRef<"Gallery", 'Boolean'>
+  readonly isPublic: Prisma.FieldRef<"Gallery", 'Boolean'>
   readonly sortOrder: Prisma.FieldRef<"Gallery", 'Int'>
   readonly publishedAt: Prisma.FieldRef<"Gallery", 'DateTime'>
   readonly createdAt: Prisma.FieldRef<"Gallery", 'DateTime'>

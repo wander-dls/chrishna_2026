@@ -1,6 +1,51 @@
 export interface SectionHeadingProps {
-    eyebrow: string
+    eyebrow?: string
     title: string
     description: string
     alignment?: "left" | "center"
+}
+
+export interface PortfolioCategoryPageProps {
+    params: Promise<{ category: string }>
+}
+
+export interface PortfolioGalleryCardProps {
+    title: string
+    coverImage: string
+    href: string
+}
+
+export interface PublicGalleryPageProps {
+    params: Promise<{ 
+        category: string
+        slug: string
+    }>
+}
+
+export interface PublicGalleryPhoto {
+    id: string
+    imageUrl: string | null
+    caption: string | null
+    altText: string | null
+}
+
+export interface PhotoGalleryProps {
+    photos: PublicGalleryPhoto[]
+    galleryTitle: string
+}
+
+export interface PhotoGalleryGridProps {
+    photos: PublicGalleryPhoto[]
+    galleryTitle: string
+    onPhotoClick: (index: number) => void
+}
+
+export interface PhotoLighboxProps {
+    photo: PublicGalleryPhoto
+    galleryTitle: string
+    onClose: () => void
+    onPrevious: () => void
+    onNext: () => void
+    currentIndex: number | null
+    totalPhotos: number
 }

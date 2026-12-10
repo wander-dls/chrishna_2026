@@ -160,6 +160,7 @@ export const GalleryScalarFieldEnum = {
   status: 'status',
   coverImgUrl: 'coverImgUrl',
   isFeatured: 'isFeatured',
+  isPublic: 'isPublic',
   sortOrder: 'sortOrder',
   publishedAt: 'publishedAt',
   createdAt: 'createdAt',

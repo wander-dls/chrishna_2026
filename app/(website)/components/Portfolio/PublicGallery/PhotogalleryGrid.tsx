@@ -1,0 +1,41 @@
+"use client"
+
+import Image from "next/image"
+
+import type { PhotoGalleryGridProps } from "@/types/website"
+import { GALLERY_CONSTANTS } from "@/constants/gallery"
+
+function PhotogalleryGrid({
+    photos,
+    galleryTitle,
+    onPhotoClick
+}: PhotoGalleryGridProps) {
+  return (
+    <div className={GALLERY_CONSTANTS.grid.columns}>
+      {
+        photos.map((photo, index) => (
+          <button
+            key={photo.id}
+            type="button"
+            disabled={!photo.imageUrl}
+            onClick={() => onPhotoClick(index)}
+            aria-label={`view ${photo.caption || galleryTitle}`}
+            className={`group relative ${GALLERY_CONSTANTS.grid.imageAspectRatio} overflow-hidden bg-muted disabled:cursor-default`}
+          >
+              {
+                photo.imageUrl && (
+                  <Image 
+                    src={photo.imageUrl}
+                    alt={photo.altText || photo.caption || galleryTitle}
+                    fill
+                    sizes={GALLERY_CONSTANTS.grid.imageSizes}
+                    className={GALLERY_CONSTANTS.grid.imageTransition}/>
+                )
+              }
+          </button>
+        ))
+      }
+    </div>
+  )
+}
+export default PhotogalleryGrid

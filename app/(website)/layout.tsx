@@ -5,7 +5,7 @@ function layout({ children }: { children: React.ReactNode}) {
   return (
     <>
       <Navigation />
-      <div>{children}</div>
+        {children}
       <Footer />
     </>
   )
