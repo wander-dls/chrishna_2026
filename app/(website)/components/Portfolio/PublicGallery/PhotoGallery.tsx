@@ -1,7 +1,6 @@
 "use client"
 
-import Image from "next/image"
-import PhotoGalleryGrid from "./PhotogalleryGrid"
+import PhotoGalleryGrid from "./PhotoGalleryGrid"
 import PhotoLightbox from "./PhotoLightbox"
 
 // types
@@ -9,8 +8,10 @@ import type { PhotoGalleryProps } from "@/types/website"
 
 // hook
 import  useLightbox  from "@/hooks/useLightbox"
+import useLightboxFocus from "@/hooks/useLightboxFocus"
 
 export default function PhotoGallery({ photos, galleryTitle }: PhotoGalleryProps) {
+
     const {
         activeIndex,
         openLightbox,
@@ -21,12 +22,21 @@ export default function PhotoGallery({ photos, galleryTitle }: PhotoGalleryProps
 
     const activePhoto = activeIndex !== null ? photos[activeIndex] : null
 
+    const {
+        rememberTrigger,
+        restoreFocus,
+        closeButtonRef
+    } = useLightboxFocus(activePhoto !== null)
+
     return (
         <>
             <PhotoGalleryGrid 
                 photos={photos}
                 galleryTitle={galleryTitle}
-                onPhotoClick={openLightbox}
+                onPhotoClick={(index, button) => {
+                    rememberTrigger(button)
+                    openLightbox(index)
+                }}
             />
 
             {
@@ -34,11 +44,15 @@ export default function PhotoGallery({ photos, galleryTitle }: PhotoGalleryProps
                     <PhotoLightbox
                         photo={activePhoto}
                         galleryTitle={galleryTitle}
-                        onClose={closeLightbox}
+                        onClose={() => {
+                            closeLightbox()
+                            restoreFocus()
+                        }}
                         onPrevious={showPrevious}
                         onNext={showNext}
                         currentIndex={activeIndex}
                         totalPhotos={photos.length}
+                        closeButtonRef={closeButtonRef}
                     />
                 )
             }

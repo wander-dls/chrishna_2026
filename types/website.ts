@@ -37,7 +37,10 @@ export interface PhotoGalleryProps {
 export interface PhotoGalleryGridProps {
     photos: PublicGalleryPhoto[]
     galleryTitle: string
-    onPhotoClick: (index: number) => void
+    onPhotoClick: (
+        index: number,
+        button: HTMLButtonElement
+    ) => void
 }
 
 export interface PhotoLighboxProps {
@@ -48,4 +51,5 @@ export interface PhotoLighboxProps {
     onNext: () => void
     currentIndex: number | null
     totalPhotos: number
+    closeButtonRef: React.RefObject<HTMLButtonElement | null>
 }

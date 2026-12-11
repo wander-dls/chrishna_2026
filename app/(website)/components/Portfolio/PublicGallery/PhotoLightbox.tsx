@@ -18,7 +18,8 @@ export default function PhotoLightbox({
   onPrevious,
   onNext,
   currentIndex,
-  totalPhotos
+  totalPhotos,
+  closeButtonRef
 }: PhotoLighboxProps) {
 
   useEffect(() => {
@@ -51,6 +52,7 @@ export default function PhotoLightbox({
       onClick={onClose}>
         {/* close button */}
         <button
+            ref={closeButtonRef}
             type="button"
             onClick={onClose}
             aria-label="close photo viwer"

@@ -5,7 +5,7 @@ import Image from "next/image"
 import type { PhotoGalleryGridProps } from "@/types/website"
 import { GALLERY_CONSTANTS } from "@/constants/gallery"
 
-function PhotogalleryGrid({
+function PhotoGalleryGrid({
     photos,
     galleryTitle,
     onPhotoClick
@@ -18,7 +18,7 @@ function PhotogalleryGrid({
             key={photo.id}
             type="button"
             disabled={!photo.imageUrl}
-            onClick={() => onPhotoClick(index)}
+            onClick={e => onPhotoClick(index, e.currentTarget)}
             aria-label={`view ${photo.caption || galleryTitle}`}
             className={`group relative ${GALLERY_CONSTANTS.grid.imageAspectRatio} overflow-hidden bg-muted disabled:cursor-default`}
           >
@@ -38,4 +38,4 @@ function PhotogalleryGrid({
     </div>
   )
 }
-export default PhotogalleryGrid
+export default PhotoGalleryGrid
