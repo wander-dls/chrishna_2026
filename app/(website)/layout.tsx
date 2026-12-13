@@ -1,5 +1,5 @@
 import Navigation from '@/app/(website)/components/Navigation/Navigation'
-import Footer from '@/app/(website)/components/Footer/Footer'
+import Footer from '@/app/(website)/components/Footer/WebsiteFooter'
 
 function layout({ children }: { children: React.ReactNode}) {
   return (
