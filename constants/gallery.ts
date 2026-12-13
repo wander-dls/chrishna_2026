@@ -1,7 +1,7 @@
 
 export const GALLERY_CONSTANTS = {
   grid: {
-    columns: "grid gap-4 sm:grid-cols-2 lg:grid-cols-3",
+    columns: "grid grid-cols-1 gap-3 ms:gap-4 sm:grid-cols-2 lg:grid-cols-3",
     imageAspectRatio: "aspect-[4/5]",
     imageSizes:
       "(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw",

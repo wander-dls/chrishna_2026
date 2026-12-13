@@ -53,3 +53,10 @@ export interface PhotoLighboxProps {
     totalPhotos: number
     closeButtonRef: React.RefObject<HTMLButtonElement | null>
 }
+
+export interface GalleryImageProps {
+    src: string
+    alt: string
+    sizes: string
+    className?: string
+}

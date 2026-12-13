@@ -1,6 +1,6 @@
 import Link from "next/link"
 
-import { HOME_HERO } from "@/constants/home"
+import { HOME_HERO } from "@/constants/home/home"
 
 export default function Hero() {
 

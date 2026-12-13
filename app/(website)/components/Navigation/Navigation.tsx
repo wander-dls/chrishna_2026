@@ -46,7 +46,7 @@ export default function Navigation() {
                     </Link>
                 </div>
                 {/* Mobile Menu Button */}
-                <div className="bg-red-500 z-50 md:hidden">
+                <div className="z-50 md:hidden">
                     <button
                         type="button"
                         onClick={() => {

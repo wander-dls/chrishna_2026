@@ -4,12 +4,19 @@ import { notFound } from "next/navigation"
 
 import  SectionHeading from "@/app/(website)/components/Share/SectionHeading"
 import PhotoGallery from "@/app/(website)/components/Portfolio/PublicGallery/PhotoGallery"
-import Image from "next/image"
 
 import { getPublicGalleryBySlug } from "@/lib/portfolio"
+import { getPortfolioGalleryMetadata } from "@/lib/seo/portfolio"
 
 // types
 import type { PublicGalleryPageProps } from "@/types/website"
+
+export async function generateMetadata({ params }: PublicGalleryPageProps) {
+
+    const { category, slug } = await params
+
+    return getPortfolioGalleryMetadata(category, slug)
+}
 
 
 export default async function PublicGalleryPage({

@@ -1,6 +1,6 @@
 "use client"
 
-import Image from "next/image"
+import GalleryImage from "./GalleryImage"
 
 import type { PhotoGalleryGridProps } from "@/types/website"
 import { GALLERY_CONSTANTS } from "@/constants/gallery"
@@ -24,12 +24,12 @@ function PhotoGalleryGrid({
           >
               {
                 photo.imageUrl && (
-                  <Image 
-                    src={photo.imageUrl}
-                    alt={photo.altText || photo.caption || galleryTitle}
-                    fill
-                    sizes={GALLERY_CONSTANTS.grid.imageSizes}
-                    className={GALLERY_CONSTANTS.grid.imageTransition}/>
+                  <GalleryImage 
+                      src={photo.imageUrl}
+                      alt={photo.altText || photo.caption || galleryTitle}
+                      sizes={GALLERY_CONSTANTS.grid.imageSizes}
+                      className={GALLERY_CONSTANTS.grid.imageTransition}
+                      />
                 )
               }
           </button>
