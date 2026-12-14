@@ -1,12 +1,12 @@
-export const instant = false
-
 import Link from "next/link"
 
 import { FOOTER_CONTENT } from "@/constants/website/footer"
+import { connection } from "next/server"
 
 
-export default function WebsiteFooter() {
+export default async function WebsiteFooter() {
 
+    await connection()
     const currentYear = new Date().getFullYear()
 
     return (

@@ -5,7 +5,7 @@ import { HOME_ABOUT } from "@/constants/home/about"
 
 export default function AboutPage() {
     return (
-        <section className="overflow-hidden bg-background px-6 py-24 md:px-12 lg:py-32">
+        <section id="about" className="overflow-hidden bg-background px-6 py-24 md:px-12 lg:py-32">
             <div className="mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-24">
                 
                 {/* Image composition */}

@@ -1,12 +1,14 @@
+export const instant = false
+
 import Navigation from '@/app/(website)/components/Navigation/Navigation'
-import Footer from '@/app/(website)/components/Footer/WebsiteFooter'
+import WebsiteFooter from '@/app/(website)/components/Footer/WebsiteFooter'
 
 function layout({ children }: { children: React.ReactNode}) {
   return (
     <>
       <Navigation />
         {children}
-      <Footer />
+      <WebsiteFooter />
     </>
   )
 }

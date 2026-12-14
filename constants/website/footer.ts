@@ -13,6 +13,7 @@ export const FOOTER_CONTENT = {
     { label: "About", href: "/about" },
     { label: "Portfolio", href: "/portfolio" },
     { label: "Contact", href: "/contact" },
+    { label: "Services", href: "/services"}
   ],
 
   portfolio: [
