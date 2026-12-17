@@ -1,10 +1,12 @@
 import Link from "next/link"
+import ScrollDownBtn from "../../Share/ScrollDownBtn"
 
 import { HOME_HERO } from "@/constants/home/home"
 
 export default function Hero() {
 
     return (
+        <>
         <section className="relalative flex min-h-[85vh] items-center justify-center overflow-hidden bg-muted bg-[url('/images/placeholders/wedding_photo_for_about.jpeg')] bg-cover bg-center px-6 py-24 ">
             <div className="relative z-10 max-auto max-w-4xl space-y-8 text-center">
                 <p className="flex items-center justify-center gap-6 text-xs font-medium tracking-[0.3em] text-primary before:h-px before:w-16 before:bg-primary/70 after:h-px after:w-16 after:bg-primary/70 -mb-2">{HOME_HERO.eyebrow}</p>
@@ -20,5 +22,11 @@ export default function Hero() {
                 </div>
             </div>
         </section>
+        <section className="flex items-center justify-center -mt-12 text-primary-foreground">
+             <div className="z-20 ">
+                <ScrollDownBtn targetId="about"/>
+            </div>
+        </section>
+        </>
     )
 }

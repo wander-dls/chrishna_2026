@@ -60,3 +60,7 @@ export interface GalleryImageProps {
     sizes: string
     className?: string
 }
+
+export interface ScrollDownBtnProps {
+    targetId: string
+}

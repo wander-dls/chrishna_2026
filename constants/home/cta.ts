@@ -7,7 +7,7 @@ export const HOME_CTA = {
 
   cta: {
     label: "GET IN TOUCH",
-    href: "/contact",
+    href: "/Contact",
   },
 
   backgroundText: "YOUR STORY",

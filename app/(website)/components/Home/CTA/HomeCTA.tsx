@@ -1,4 +1,5 @@
 import Link from "next/link"
+import ScrollDownBtn from "../../Share/ScrollDownBtn"
 
 import { HOME_CTA } from "@/constants/home/cta"
 
@@ -6,7 +7,7 @@ import { HOME_CTA } from "@/constants/home/cta"
 export default function HomeCTA() {
 
     return (
-        <section className="relative overflow-hidden bg-primary px-6 py-24 md:px-12 lg:py-32">
+        <section id="cta" className="relative overflow-hidden bg-primary px-6 py-24 md:px-12 lg:py-32 h-150 -scroll-mt-20">
             {/* Decorative background detail */}
             <span aria-hidden="true" className="pointer-events-none absolute -right-10 top-1/2 -translate-y-1/2 select-none font-serif text-[15rem] font-bold tracking-tighter text-white/3 md:text-[22rem] text-center">
                 {HOME_CTA.backgroundText}

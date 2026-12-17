@@ -1,11 +1,13 @@
 import Image from "next/image"
 import Link from "next/link"
+import ScrollDownBtn from "../../Share/ScrollDownBtn"
 
 import { HOME_ABOUT } from "@/constants/home/about"
 
 export default function AboutPage() {
     return (
-        <section id="about" className="overflow-hidden bg-background px-6 py-24 md:px-12 lg:py-32">
+        <>
+        <section id="about" className="overflow-hidden bg-background px-6 py-24 md:px-12 lg:py-32 -scroll-mt-25">
             <div className="mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-24">
                 
                 {/* Image composition */}
@@ -71,5 +73,11 @@ export default function AboutPage() {
                 </div>
             </div>
         </section>
+         <section className="flex items-center justify-center -mt-25">
+            <div className="z-20">
+                <ScrollDownBtn targetId="featured"/>
+            </div>
+        </section>
+        </>
     )
 }
