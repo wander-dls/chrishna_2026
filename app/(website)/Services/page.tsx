@@ -1,9 +1,9 @@
-import ServicesHero from "./ServiceHero/ServicesHero"
-import ServicesIntroduction from "./ServiceIntroduction/ServicesIntroduction"
-import ServicesGrid from "./ServicesGrid/ServicesGrid"
-import ServicesPackages from "./ServicesPackages/ServicesPackages"
-import ServicesProcess from "./ServicesProcess/ServicesProcess"
-import ServicesCTA from "./ServicesCTA/ServicesCTA"
+import ServicesHero from "@/app/(website)/components/Services/ServiceHero/ServicesHero"
+import ServicesIntroduction from "@/app/(website)/components/Services/ServiceIntroduction/ServicesIntroduction"
+import ServicesGrid from "@/app/(website)/components/Services/ServicesGrid/ServicesGrid"
+import ServicesPackages from "@/app/(website)/components/Services/ServicesPackages/ServicesPackages"
+import ServicesProcess from "@/app/(website)/components/Services/ServicesProcess/ServicesProcess"
+import ServicesCTA from "@/app/(website)/components/Services/ServicesCTA/ServicesCTA"
 
 export default function page() {
 

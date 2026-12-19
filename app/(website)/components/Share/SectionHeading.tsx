@@ -1,9 +1,9 @@
 import { SectionHeadingProps } from "@/types/website"
 
-function SectionHeading({ eyebrow, title, description, alignment = "center" }: SectionHeadingProps) {
+function SectionHeading({ eyebrow, title, description, alignment }: SectionHeadingProps) {
   return (
     <div
-        className={`maxc-w-2xl space-y-5 my-4 ${alignment === "center" ? "mx-auto text-center" : "text-left"}`}>
+        className={`max-w-2xl space-y-5 my-4 ${alignment}`}>
         <p className="flex items-center justify-center gap-4 text-xs font-medium tracking-[0.3me] text-muted-foreground">       
             {eyebrow}
         </p>

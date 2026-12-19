@@ -2,6 +2,7 @@
 
 import ContactForm from "./ContactForm"
 import useContactForm from "@/hooks/useContactForm"
+import SectionHeading from "../Share/SectionHeading"
 import Link from "next/link"
 import Image from "next/image"
 
@@ -37,15 +38,11 @@ export default function ContactSection() {
                 {/* rightr info and Contact Form */}
                 <div className="flex flex-col justify-center">
                     <div className="mb-10 text-center">
-                        <p className="mb-5 text-xs tracking-[0.3em] text-accent">
-                            {information.eyebrow}
-                        </p>
-                        <h2 className="font-serif text-4xl leading-tight text-foreground md:text-5xl">
-                            {information.heading}
-                        </h2>
-                        <p className="mt-6 text-sm leading-8 text-muted-foreground">
-                            {information.description}
-                        </p>
+                        <SectionHeading 
+                            eyebrow={information.eyebrow}
+                            title={information.heading}
+                            description={information.description}
+                        />
                     </div>
                         {
                             isSubmitted && (

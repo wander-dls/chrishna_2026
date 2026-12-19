@@ -6,7 +6,7 @@ export const CONTACT_CONTENT = {
     heading: "Let's Tell Your Story.",
     description:
       "Whether you're planning a wedding, celebrating a milestone, or simply looking to preserve meaningful moments, we'd love to hear from you. Tell us a little about your vision, and let's create something unforgettable together.",
-    image: "/images/placeholders/temp-form-pic.jpeg",
+    image: "/images/placeholders/form/temp-form-pic.jpeg",
     imageAlt: "Photography portfolio preview",
   },
   information: {

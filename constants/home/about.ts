@@ -8,11 +8,11 @@ export const HOME_ABOUT = {
   secondaryDescription:
     "With an appreciation for genuine moments and thoughtful details, every session is approached with creativity, intention, and a passion for creating timeless imagery.",
 
-  image: "/images/featured/sample-image.jpeg",
+  image: "/images/placeholders/home/about/sample-image.jpeg",
   imageAlt: "A glimpse into the world of photography",
 
   cta: {
     label: "DISCOVER MY STORY",
-    href: "/about",
+    href: "/About",
   },
 }

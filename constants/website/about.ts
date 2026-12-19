@@ -1,10 +1,11 @@
 export const ABOUT_PAGE = {
   hero: {
     eyebrow: "BEHIND THE LENS",
-    heading: "Every Photograph Has a Story.",
+    heading: "Every Story Deserves To Be Remembered.",
     description:
       "A little about the art, the vision, and the passion behind Chrishna Photography.",
-    image: "/images/placeholders/about-hero-img.jpeg",
+      imageCaption: "Every frame holds a moment. Every moment tells a story.",
+    image: "/images/placeholders/about/about-hero-img.jpeg",
     imageAlt: "A beautiful moment captured through photography",
   },
 
@@ -17,7 +18,7 @@ export const ABOUT_PAGE = {
       "At Chrishna Photography, every session is approached with creativity, intention, and a genuine appreciation for storytelling. From intimate celebrations to life's everyday milestones, the goal is to create imagery that feels natural, meaningful, and timeless.",
     closingStatement:
       "Because the most meaningful photographs aren't simply seen — they're felt, remembered, and cherished for years to come.",
-    image: "/images/placeholders/our-story-img.jpeg",
+    image: "/images/placeholders/about/our-story-img.jpeg",
     imageAlt: "A photographer capturing a meaningful moment",
   },
 
@@ -28,7 +29,7 @@ export const ABOUT_PAGE = {
       "The most meaningful photographs often come from the moments that happen naturally. A genuine smile, a quiet embrace, a shared laugh, or a fleeting glance. These are the moments worth preserving.",
     secondaryDescription:
       "Our approach is centered on creating an experience where people feel comfortable being themselves, allowing authentic emotions and meaningful connections to take center stage.",
-    image: "/images/placeholders/philosophy-img.jpeg",
+    image: "/images/placeholders/about/philosophy-img.jpeg",
     imageAlt: "An authentic and emotional photography moment",
   },
 
@@ -40,17 +41,17 @@ export const ABOUT_PAGE = {
     images: [
       {
         id: "photography-process",
-        src: "/images/placeholders/behind-work-1.jpg",
+        src: "/images/placeholders/about/behind-work-1.jpg",
         alt: "A photographer capturing a special moment",
       },
       {
         id: "creative-details",
-        src: "/images/placeholders/behind-work-2.jpg",
+        src: "/images/placeholders/about/behind-work-2.jpg",
         alt: "Photography equipment and creative details",
       },
       {
         id: "captured-moments",
-        src: "/images/placeholders/behind-work-3.jpg",
+        src: "/images/placeholders/about/behind-work-3.jpg",
         alt: "A beautiful moment captured during a photography session",
       },
     ],
@@ -99,6 +100,6 @@ export const ABOUT_PAGE = {
     description:
       "Every story is unique, and we'd love the opportunity to help you tell yours.",
     buttonLabel: "GET IN TOUCH",
-    href: "/contact",
+    href: "/Contact",
   },
 } as const

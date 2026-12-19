@@ -5,7 +5,7 @@ export const SERVICES_PAGE = {
     heading: "Photography That Tells Your Story.",
     description:
       "From meaningful celebrations to everyday moments, we create timeless imagery that captures the people, emotions, and stories worth remembering.",
-    image: "/images/placeholders/wedding_2.jpeg",
+    image: "/images/placeholders/services/hero/wedding_2.jpeg",
     imageAlt: "A photographer capturing a meaningful moment",
   },
 
@@ -22,27 +22,9 @@ export const SERVICES_PAGE = {
       title: "Wedding Photography",
       description:
         "From the anticipation of getting ready to the final dance, we capture the emotions, details, and unforgettable moments of your wedding day.",
-      image: "/images/placeholders/wedding_5.jpeg",
+      image: "/images/placeholders/services/service/wedding_photography.jpeg",
       imageAlt: "Wedding couple sharing a romantic moment",
-      href: "/Contact",
-    },
-    {
-      id: "portraits",
-      title: "Portrait Photography",
-      description:
-        "Personalized portrait sessions that celebrate individuality, confidence, and the moments that make you who you are.",
-      image: "/images/placeholders/personal_portrait.jpeg",
-      imageAlt: "Professional portrait photography",
-      href: "/Contact",
-    },
-    {
-      id: "family",
-      title: "Family Photography",
-      description:
-        "Preserve the connections, laughter, and little moments that make your family unique with timeless photographs.",
-      image: "/images/placeholders/family_portrait.jpeg",
-      imageAlt: "Family sharing a joyful moment together",
-      href: "/Contact",
+      href: "/Portfolio/weddings",
     },
     {
       id: "lifestyle",
@@ -51,7 +33,7 @@ export const SERVICES_PAGE = {
         "Natural, relaxed photography that captures authentic personalities, meaningful connections, and everyday stories.",
       image: "/images/placeholders/lifestyle_portrait.jpeg",
       imageAlt: "Natural lifestyle photography session",
-      href: "/Contact",
+      href: "/Portfolio/lifestyle",
     },
     {
       id: "events",
@@ -60,7 +42,25 @@ export const SERVICES_PAGE = {
         "Thoughtfully documented celebrations and special occasions, preserving the atmosphere and moments you'll want to revisit.",
       image: "/images/placeholders/events_photo.jpeg",
       imageAlt: "Photographer documenting a special event",
-      href: "/Contact",
+      href: "/Portfolio/events",
+    },
+    {
+      id: "portraits",
+      title: "Portrait Photography",
+      description:
+        "Personalized portrait sessions that celebrate individuality, confidence, and the moments that make you who you are.",
+      image: "/images/placeholders/services/service/personal_portrait.jpeg",
+      imageAlt: "Professional portrait photography",
+      href: "/Portfolio/portraits",
+    },
+    {
+      id: "family",
+      title: "Family Photography",
+      description:
+        "Preserve the connections, laughter, and little moments that make your family unique with timeless photographs.",
+      image: "/images/placeholders/services/service/family_portrait.jpeg",
+      imageAlt: "Family sharing a joyful moment together",
+      href: "/Portfolio/family",
     },
   ],
 

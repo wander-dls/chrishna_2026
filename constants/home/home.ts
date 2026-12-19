@@ -5,10 +5,10 @@ export const HOME_HERO = {
     "Capturing genuine emotions, beautiful details, and the moments that make your story uniquely yours.",
   primaryCta: {
     label: "EXPLORE PORTFOLIO",
-    href: "/portfolio",
+    href: "/Portfolio",
   },
   secondaryCta: {
     label: "GET IN TOUCH",
-    href: "/contact",
+    href: "/Contact",
   },
 }

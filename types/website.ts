@@ -2,7 +2,7 @@ export interface SectionHeadingProps {
     eyebrow?: string
     title: string
     description: string
-    alignment?: "left" | "center"
+    alignment?: "left" | "center" | "right"
 }
 
 export interface PortfolioCategoryPageProps {

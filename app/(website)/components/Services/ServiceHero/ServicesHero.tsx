@@ -1,4 +1,5 @@
 import Image from "next/image"
+import SectionHeading from "../../Share/SectionHeading"
 
 import { SERVICES_PAGE } from "@/constants/website/services"
 
@@ -12,18 +13,15 @@ export default function ServicesHero() {
                 <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
                     {/* Content */}
                     <div className="max-w-xl">
-                        <p className="mb-6 text-xs font-medium tracking-[0.3em] text-accent">
-                            {hero.eyebrow}
-                        </p>
-                        <h2 className="font-serif text-5xl leading-[1.15] tracking-tight text-foreground sm:text-6xl lg:text-7xl">
-                            {hero.heading}
-                        </h2>
-                        <p className="mt-7 max-w-lg text-base leading-8 text-muted-foreground md:text-lg">
-                            {hero.description}
-                        </p>
+                        <SectionHeading 
+                            eyebrow={hero.eyebrow}
+                            title={hero.heading}
+                            description={hero.description}
+                            alignment="left"
+                        />
                         <div className="mt-10">
                             <a 
-                                href="/contact"
+                                href="/Contact"
                                 className="inline-flex items-center justify-center border border-primary bg-primary px-8 py-4 text-xs font-medium tracking-[0.2em] text-primary-foreground transition-colors hover:bg-primary/90">
                                 LET&apos;S CONNECT 
                             </a>
