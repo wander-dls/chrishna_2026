@@ -7,7 +7,7 @@ export default function ContactHero() {
 
     return (
         <section className="px-6 pb-16 pt-32 md:px-12 md:pb-24 md:pt-40">
-            <div className="mx-auto mb-16 max-w-3xl text-center">
+            <div className="mx-auto mb-16 max-w-6xl text-center">
                 <SectionHeading 
                     eyebrow={hero.eyebrow}
                     title={hero.heading}

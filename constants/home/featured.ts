@@ -32,7 +32,15 @@ export const FEATURED_WORK = {
       imageAlt: "Photographer documenting a special event",
       href: "/Portfolio/events",
     },
-     {
+    {
+      id: "corporate",
+      title: "Corporate Photography",
+      description: "Professional imagery that brings your brand, team, and vision into focus. From polished headshots to authentic workplace moments.",
+      image: "/images/placeholders/portfolio/categories/corporate_photography.jpeg",
+      imageAlt: "Professional corporate photography",
+      href: "/Portfolio/corporate",
+    },
+    {
       id: "portraits",
       title: "Portrait Photography",
       description:

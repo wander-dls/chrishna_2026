@@ -24,16 +24,17 @@ export default function ContactSection() {
 
     return (
         <section className="mx-auto max-w-7xl">
-            <div className="grid items-stretch gap-12 lg:grid-cols-2 lg:gap-20">
+            <div className="grid grid-cols-1 items-stretch gap-12 lg:grid-cols-2 lg:gap-20">
                 {/* Left side Image */}
-                <div className="relative lg:h-176.5 overflow-hidden  min-h-112.5 md:h-162.5">
+                <div className="relative lg:h-full overflow-hidden  min-h-112.5 md:h-full">
                     <Image 
                         src={hero.image}
                         alt={hero.imageAlt}
                         fill
                         priority
                         sizes="(max-width: 1024px) 100vw, 50vw"
-                        className="object-cover"/>
+                        className="object-cover"
+                    />
                 </div>
                 {/* rightr info and Contact Form */}
                 <div className="flex flex-col justify-center">

@@ -1,18 +1,18 @@
+
 export const FOOTER_CONTENT = {
   brand: {
     name: "Chrishna Photography",
     tagline: "EVERY STORY DESERVES TO BE SEEN.",
     description:
       "Capturing genuine moments and creating timeless imagery that tells your story.",
-      href: "/"
   },
 
   navigation: [
     { label: "Home", href: "/" },
     { label: "About", href: "/About" },
     { label: "Portfolio", href: "/Portfolio" },
+    { label: "Services", href: "/Services"},
     { label: "Contact", href: "/Contact" },
-    { label: "Services", href: "/Services"}
   ],
 
   portfolio: [

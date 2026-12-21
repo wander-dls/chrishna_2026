@@ -1,12 +1,15 @@
+"use client"
+
 import Link from "next/link"
+import useChrishnaPhoto from "@/hooks/useChrishnaPhoto"
+import BackToTop from "../Share/BackToTop"
 
 import { FOOTER_CONTENT } from "@/constants/website/footer"
-import { connection } from "next/server"
 
+export default function WebsiteFooter() {
 
-export default async function WebsiteFooter() {
-
-    await connection()
+    const { scrollToTop } = useChrishnaPhoto()
+    const { brand } = FOOTER_CONTENT
     const currentYear = new Date().getFullYear()
 
     return (
@@ -15,16 +18,17 @@ export default async function WebsiteFooter() {
                 <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-4">
                     {/* Brand */}
                     <div className="lg:col-span-1">
-                        <Link 
-                            href="/"
+                        <Link
+                        href="/" 
+                            onClick={scrollToTop}
                             className="font-serif text-2xl tracking-wide text-foreground">
-                                {FOOTER_CONTENT.brand.name}
+                                {brand.name}
                         </Link>
                         <p className="mt-3 text-xs tracking-[0.2em] text-accent">
-                            {FOOTER_CONTENT.brand.tagline}
+                            {brand.tagline}
                         </p>
                         <p className="mx-auto mt-5 max-w-xs text-sm leading-7 text-muted-foreground md:mx-0">
-                            {FOOTER_CONTENT.brand.description}
+                            {brand.description}
                         </p>
                     </div>
                     {/* Explore */}
@@ -95,6 +99,7 @@ export default async function WebsiteFooter() {
                     </p>
                 </div>
             </div>
+            <BackToTop />
         </footer>
     )
 }

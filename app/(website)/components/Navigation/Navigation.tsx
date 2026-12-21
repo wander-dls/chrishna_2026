@@ -50,7 +50,6 @@ export default function Navigation() {
                     <button
                         type="button"
                         onClick={() => {
-                            console.log("Click detected")
                             setIsMenuOpen(prev => !prev)
                         }}
                         className="relative cursor-pointer min-h-12 min-w-12">
@@ -89,17 +88,3 @@ export default function Navigation() {
        </header> 
     )
 }
-
-    //   <button 
-    //     type="button"
-    //     aria-label={isMenuOpen ? "Close Navigation Menu" : "Open Navigation Menu"}
-    //     aria-expanded={isMenuOpen}
-    //     aria-controls="mobile-navigation"
-    //     onClick={() => {
-    //         setIsMenuOpen(prev => !prev)
-    //     }}
-    //     className="relative touch-manipulation pointer-events inline-flex items-center justify-center text-foreground md:hidden p-3">
-    //     {
-    //         isMenuOpen ? <X size={24} /> : <Menu size={24} />
-    //     }
-    // </button>

@@ -15,6 +15,7 @@ export default function ServicesHero() {
                     <div className="max-w-xl">
                         <SectionHeading 
                             eyebrow={hero.eyebrow}
+                            eyebrowClassName="justify-start"
                             title={hero.heading}
                             description={hero.description}
                             alignment="left"

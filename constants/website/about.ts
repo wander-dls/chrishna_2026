@@ -1,3 +1,6 @@
+
+import type { BehindTheLensImageLayout } from "@/types/website"
+
 export const ABOUT_PAGE = {
   hero: {
     eyebrow: "BEHIND THE LENS",
@@ -18,6 +21,7 @@ export const ABOUT_PAGE = {
       "At Chrishna Photography, every session is approached with creativity, intention, and a genuine appreciation for storytelling. From intimate celebrations to life's everyday milestones, the goal is to create imagery that feels natural, meaningful, and timeless.",
     closingStatement:
       "Because the most meaningful photographs aren't simply seen — they're felt, remembered, and cherished for years to come.",
+    imageCaption: "Behind every photograph is a story worth telling.",
     image: "/images/placeholders/about/our-story-img.jpeg",
     imageAlt: "A photographer capturing a meaningful moment",
   },
@@ -41,18 +45,21 @@ export const ABOUT_PAGE = {
     images: [
       {
         id: "photography-process",
-        src: "/images/placeholders/about/behind-work-1.jpg",
+        src: "/images/placeholders/about/behind-work-1.jpeg",
         alt: "A photographer capturing a special moment",
+        layout: "featured"
       },
       {
         id: "creative-details",
-        src: "/images/placeholders/about/behind-work-2.jpg",
+        src: "/images/placeholders/about/behind-work-2.jpeg",
         alt: "Photography equipment and creative details",
+        layout: "wide"
       },
       {
         id: "captured-moments",
-        src: "/images/placeholders/about/behind-work-3.jpg",
+        src: "/images/placeholders/about/behind-work-3.jpeg",
         alt: "A beautiful moment captured during a photography session",
+        layout: "wide"
       },
     ],
   },
@@ -103,3 +110,9 @@ export const ABOUT_PAGE = {
     href: "/Contact",
   },
 } as const
+
+export const IMAGE_LAYOUT: Record<BehindTheLensImageLayout, string> = {
+  featured: "aspect-4/5 md:col-span-6 md:row-span-2",
+  wide: "aspect-16/10 md:col-span-6",
+  square: "aspect-square md:col-span-4"
+}

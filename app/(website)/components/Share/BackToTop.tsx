@@ -23,7 +23,7 @@ const BackToTop = () => {
         }
     }, [])
 
-    const scroillToTop = () => {
+    const scrollToTop = () => {
         window.scrollTo({
             top: 0,
             behavior: 'smooth'
@@ -36,7 +36,7 @@ const BackToTop = () => {
   return (
     <button  
         type="button"
-        onClick={scroillToTop}
+        onClick={scrollToTop}
         aria-label="back to Top"
         title="Back to Top"
         className='fixed bottom-6 right-5 z-40 flex h-12 w-12 items-center justify-center rounded-full bg-primary text-white shadow-lg transition-all duration-200 hover:translate-y-1 hover:bg-muted-foreground focus-visible:outline-2 focus-visible:outline-valmaids-color-primary sm:bottom-8 sm:right-8 cursor-pointer'>

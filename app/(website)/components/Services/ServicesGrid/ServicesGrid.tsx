@@ -11,7 +11,7 @@ export default function ServicesGrid() {
                 <div className="grid grid-cols-1 gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
                     {
                         SERVICES_PAGE.services.map(service => (
-                            <article
+                            <div
                                 key={service.id}
                                 className="group">
                                     <Link 
@@ -37,7 +37,7 @@ export default function ServicesGrid() {
                                                 </span>
                                             </div>
                                     </Link>
-                            </article>
+                            </div>
                         ))
                     }
                 </div>

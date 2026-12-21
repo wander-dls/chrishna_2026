@@ -1,6 +1,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import ScrollDownBtn from "../../Share/ScrollDownBtn"
+import SectionHeading from "../../Share/SectionHeading"
 
 import { HOME_ABOUT } from "@/constants/home/about"
 
@@ -8,8 +9,32 @@ export default function AboutPage() {
     return (
         <>
         <section id="about" className="overflow-hidden bg-background px-6 py-24 md:px-12 lg:py-32 -scroll-mt-25">
-            <div className="mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-24">
+            <div className="mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-24 gap-y-4">
+                {/* Section Heading */}
+                <div className="relative">
+                    <SectionHeading 
+                        eyebrow={HOME_ABOUT.eyebrow}
+                        eyebrowClassName="items-center justify-start text-left mb-10"
+                        title={HOME_ABOUT.heading}
+                        description={HOME_ABOUT.description}
+                        secondDescription={HOME_ABOUT.secondaryDescription}
+                        quote={HOME_ABOUT.quote}
+                        className="mb-4"
+                        
+                    />
                 
+                    {/* CTA */}
+                    <div className="mt-15">
+                        <Link
+                        href={HOME_ABOUT.cta.href}
+                        className="group inline-flex items-center gap-4 border-b border-foreground/30 pb-3 text-md tracking-[0.2em] text-foreground transition-colors hover:border-accent hover:text-accent">
+                                {HOME_ABOUT.cta.label}
+                                <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-2">
+                                    →
+                                </span>
+                        </Link>
+                    </div>
+                </div>
                 {/* Image composition */}
                 <div className="relative mx-auto w-full max-w-140 lg:mx-0">
                     {/* decorative frame */}
@@ -38,8 +63,19 @@ export default function AboutPage() {
                     </span>
                 </div>
                 {/* Editorial content */}
-                <div className="relative pt-8 lg:pt-0">
-                    <div className="mb-7 flex items-center gap-4">
+                
+            </div>
+        </section>
+        <section className="flex items-center justify-center">
+            <div className="z-20">
+                <ScrollDownBtn targetId="featured"/>
+            </div>
+        </section>
+        </>
+    )
+}
+
+{/* <div className="mb-7 flex items-center gap-4">
                         <span className="h-px w-10 bg-accent" />
                         <span className="text-[11px] tracking-[0.3em]">
                             {HOME_ABOUT.eyebrow}
@@ -54,30 +90,4 @@ export default function AboutPage() {
                     </p>
                     <p className="max-w-lg text-base leading-8 text-muted-foreground">
                         {HOME_ABOUT.secondaryDescription}
-                    </p>
-                    {/* Brand Statement */}
-                    <blockquote className="my-9 border-l-2 border-accent pl-6">
-                        <p className="max-w-md font-serif text-xl italic leading-relaxed text-foreground">
-                            &quot;The most beautiful photographs are the ones that make you feel something.&quot;
-                        </p>
-                    </blockquote>
-                    {/* CTA */}
-                    <Link
-                        href={HOME_ABOUT.cta.href}
-                        className="group inline-flex items-center gap-4 border-b border-foreground/30 pb-3 text-xs tracking-[0.2em] text-foreground transition-colors hover:border-accent hover:text-accent">
-                            {HOME_ABOUT.cta.label}
-                            <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-2">
-                                →
-                            </span>
-                    </Link>
-                </div>
-            </div>
-        </section>
-         <section className="flex items-center justify-center -mt-25">
-            <div className="z-20">
-                <ScrollDownBtn targetId="featured"/>
-            </div>
-        </section>
-        </>
-    )
-}
+                    </p> */}

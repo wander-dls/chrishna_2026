@@ -1,8 +1,17 @@
 export interface SectionHeadingProps {
     eyebrow?: string
-    title: string
-    description: string
+    title?: string
+    description?: string
+    secondDescription?: string
     alignment?: "left" | "center" | "right"
+    className?: string
+    eyebrowClassName?: string
+    titleClassName?: string
+    descriptionClassName?: string
+    secondaryDescriptionClassName?: string
+    linesClassName?: string
+    // for about section on home
+    quote?: string
 }
 
 export interface PortfolioCategoryPageProps {
@@ -64,3 +73,6 @@ export interface GalleryImageProps {
 export interface ScrollDownBtnProps {
     targetId: string
 }
+
+export type BehindTheLensImageLayout = "featured" | "wide" | "square"
+

@@ -18,6 +18,10 @@ export const PORTFOLIO_CATEGORIES_INFO = {
     title: "Events",
     description: "Preserving the atmosphere of special occasions.",
   },
+  corporate: {
+    title: "Corporate",
+    description: "Professional imagery that captures people, brands, and business stories.",
+  },
   portraits: {
     title: "Portraits",
     description: "Capturing individuality, personality, and personal stories."
@@ -39,6 +43,7 @@ export const PORTFOLIO_CATEGORIES = {
       image: "/images/placeholders/portfolio/categories/wedding_photography.jpeg",
       imageAlt: "Wedding couple sharing a romantic moment",
       href: "/Portfolio/weddings",
+      linkLabel: "VISIT GALLERY"
     },
   {
       title: "Lifestyle",
@@ -46,6 +51,7 @@ export const PORTFOLIO_CATEGORIES = {
       image: "/images/placeholders/lifestyle_portrait.jpeg",
       imageAlt: "Natural lifestyle photography session",
       href: "/Portfolio/lifestyle",
+      linkLabel: "VISIT GALLERY"
     },
     {
       title: "Events",
@@ -53,6 +59,15 @@ export const PORTFOLIO_CATEGORIES = {
       image: "/images/placeholders/events_photo.jpeg",
       imageAlt: "Photographer documenting a special event",
       href: "/Portfolio/events",
+      linkLabel: "VISIT GALLERY"
+    },
+    {
+      title: "Corporate",
+      description: "Professional photography for businesses, teams, and personal brands.",
+      image: "/images/placeholders/portfolio/categories/corporate_photography.jpeg",
+      imageAlt: "Professional corporate photography",
+      href: "/Portfolio/corporate",
+      linkLabel: "VISIT GALLERY"
     },
     {
       title: "Portraits",
@@ -60,6 +75,7 @@ export const PORTFOLIO_CATEGORIES = {
       image: "/images/placeholders/portfolio/categories/personal_portrait.jpeg",
       imageAlt: "Professional portrait photography",
       href: "/Portfolio/portraits",
+      linkLabel: "VISIT GALLERY"
     },
     {
       title: "Family",
@@ -67,7 +83,8 @@ export const PORTFOLIO_CATEGORIES = {
       image: "/images/placeholders/services/service/family_portrait.jpeg",
       imageAlt: "Family sharing a joyful moment together",
       href: "/Portfolio/family",
-    },
+      linkLabel: "VISIT GALLERY"
+    }
   ]
 } as const
 

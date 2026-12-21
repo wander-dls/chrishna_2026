@@ -1,4 +1,5 @@
 import Link from "next/link"
+import SectionHeading from "../../Share/SectionHeading"
 
 import { SERVICES_PAGE } from "@/constants/website/services"
 
@@ -11,16 +12,12 @@ export default function ServicesPackages() {
         <section className="bg-card px-6 py-24 md:px-12 md:py-32">
             <div className="mx-auto max-w-7xl">
                 {/* Section heading */}
-                <div className="mx-auto mb-16 max-w-2xl text-center">
-                    <p className="mb-5 text-xs font-medium tracking-[0.3em] text-accent">
-                        {packages.eyebrow}
-                    </p>
-                    <h2 className="font-serif text-4xl leading-tight text-foreground md:text-5xl">
-                        {packages.heading}
-                    </h2>
-                    <p className="mt-6 text-base leading-8 text-muted-foreground">
-                        {packages.description}
-                    </p>
+                <div className="mx-auto mb-16 max-w-6xl text-center">
+                    <SectionHeading 
+                        eyebrow={packages.eyebrow}
+                        title={packages.heading}
+                        description={packages.description}
+                    />
                 </div>
                 {/* Package cards */}
                 <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3 lg:items-center">
