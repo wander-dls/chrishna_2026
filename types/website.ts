@@ -31,6 +31,15 @@ export interface PublicGalleryPageProps {
     }>
 }
 
+export interface PortfolioCategoryCardProps {
+    title: string
+    description: string
+    image: string
+    imageAlt: string
+    href: string
+    linkLabel?: string
+}
+
 export interface PublicGalleryPhoto {
     id: string
     imageUrl: string | null

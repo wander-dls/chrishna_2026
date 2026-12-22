@@ -46,7 +46,7 @@ export default function AboutValues() {
                     }
                 </div>
             </div>
-            <div className="flex items-center justify-center">
+            <div className="flex items-center justify-center mt-20">
                 <ScrollDownBtn targetId="cta"/>
             </div>
         </section>

@@ -48,7 +48,7 @@ export const PORTFOLIO_CATEGORIES = {
   {
       title: "Lifestyle",
       description: "Authentic personalities and individual stories.",
-      image: "/images/placeholders/lifestyle_portrait.jpeg",
+      image: "/images/placeholders/portfolio/categories/lifestyle_portrait.jpeg",
       imageAlt: "Natural lifestyle photography session",
       href: "/Portfolio/lifestyle",
       linkLabel: "VISIT GALLERY"
@@ -56,7 +56,7 @@ export const PORTFOLIO_CATEGORIES = {
     {
       title: "Events",
       description: "Preserving the atmosphere of special occasions.",
-      image: "/images/placeholders/events_photo.jpeg",
+      image: "/images/placeholders/portfolio/categories/git add .events_photo.jpeg",
       imageAlt: "Photographer documenting a special event",
       href: "/Portfolio/events",
       linkLabel: "VISIT GALLERY"

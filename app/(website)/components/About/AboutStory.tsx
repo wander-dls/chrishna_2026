@@ -48,7 +48,7 @@ export default function AboutStory() {
                 </div>
                 </div>
             </div>
-            <div className="flex items-center justify-center">
+            <div className="flex items-center justify-center mt-20">
                 <ScrollDownBtn targetId="philosophy"/>
             </div>
         </section>
