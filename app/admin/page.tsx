@@ -1,34 +1,48 @@
 export const instant = false
 
-import  StatCard from "./components/StatCard"
-import RecentInquiries from "./components/RecentInquiries"
+import  StatCard from "./components/dashboard/StatCard"
+import RecentInquiries from "./components/dashboard/RecentInquiries"
+import AdminSectionHeading from "./components/shared/AdminSectionHeading"
+
 import { getDashboardStats, getRecentInquiries } from "@/lib/dashboard"
-import { DASHBOARD_STATS } from "@/constants/dashboard"
+import { DASHBOARD_STATS, ADMIN_DASHBOARD_HEADER_INFO } from "@/constants/admin/dashboard"
 
-async function AdminDashboardPage() {
+export default async function AdminDashboardPage() {
 
-  const stats = await getDashboardStats()
-  const inquiries = await getRecentInquiries()
+  const [stats, inquiries] = await Promise.all([
+    getDashboardStats(),
+    getRecentInquiries()
+  ])
+
+  const headerInfo = ADMIN_DASHBOARD_HEADER_INFO
 
   return (
-    <div className="space-y-8 p-6">
-        <header>
-            <h1 className="text-2xl font-semibold">AdminDashboardPage</h1>
-            <p className="text-muted-foreground">Welcome to your photography dashboard</p>
-        </header>
-
-        <section>
+    <div className="mx-auto w-full max-w-7xl space-y-8 p-6 md:p-8">
+      {/* Dashboard heading */}
+        <div>
+          <AdminSectionHeading 
+            eyebrow={headerInfo.eyebrow}
+            title={headerInfo.title}
+            description={headerInfo.description}
+          />
+        </div>
+        <section aria-label="Dashboard statistics">
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
               {
                 DASHBOARD_STATS.map(({title, key}) => (
-                  <StatCard key={title} title={title} value={String(stats[key])} />
+                  <StatCard 
+                      key={title} 
+                      title={title} 
+                      value={String(stats[key])} 
+                  />
                 ))
               }
           </div>
         </section>
-
-        <RecentInquiries inquiries={inquiries}/>
+        {/* Recent Inquiries */}
+        <section>
+          <RecentInquiries inquiries={inquiries}/>
+        </section>
     </div>
   )
 }
-export default AdminDashboardPage

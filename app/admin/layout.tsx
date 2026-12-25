@@ -17,10 +17,10 @@ export default async function AdminLayout({ children, }: { children: ReactNode }
     
 
     return (
-        <div>
-            <header className="flex items-center justify-center order-b p-4">
+        <div className="min-h-screen">
+            <header className="mx-auto flex w-full max-w-7xl justify-end px-6 pt-6 md:px-8">
                 <form action={logout}>
-                    <Button type="submit" variant="default">Sign Out</Button>
+                    <Button type="submit" variant="outline" size="sm">Sign Out</Button>
                 </form>
             </header>
             <main>

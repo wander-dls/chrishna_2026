@@ -1,5 +1,5 @@
 
-import type { Inquiry } from "@/prisma/.../generated/prisma/client"
+import type { Inquiry, InquiryStatus } from "@/prisma/.../generated/prisma/client"
 
 export interface StatCardProps {
     title: string
@@ -19,9 +19,15 @@ export interface DashboardStats {
 }
 
 export interface InquiriesStatusBadgeProps {
-    status: string
+    status: InquiryStatus
 }
 
 export interface InquiryDetailsPageProps {
     params: Promise<{ id: string }>
+}
+
+export interface AdminSectionHeadingProps {
+    eyebrow?: string
+    title?: string
+    description?: string
 }

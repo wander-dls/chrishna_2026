@@ -1,7 +1,7 @@
-import Link from "next/link"
-import Image from "next/image"
+export const instant = false
+
 import SectionHeading from "@/app/(website)/components/Share/SectionHeading"
-import PortfolioCategoryCard from "../components/Portfolio/PortfilioCategoryCard"
+import PortfolioCategoryCard from "../components/Portfolio/PortfolioCategoryCard"
 
 import { PORTFOLIO_CATEGORIES, PORTFOLIO_HEADING } from "@/constants/portfolio/categories"
 
@@ -35,7 +35,6 @@ export default function PortfolioPage() {
                     }
                 </div>
             </div>
-            {/* <BackToTop /> */}
         </main>
     )
 }

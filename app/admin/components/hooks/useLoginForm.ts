@@ -49,6 +49,12 @@ export function useLoginForm({
         return
       }
 
+      // reset form
+      setEmail("")
+      setPassword("")
+      setShowPassword(false)
+      setError("")
+
       router.push(redirectTo)
       router.refresh()
     } catch {

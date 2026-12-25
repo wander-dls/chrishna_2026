@@ -7,8 +7,8 @@ import { formatDate } from "@/lib/formatDate"
 import { updateInquiryStatus } from "@/app/admin/inquiries/actions"
 
 import Link from "next/link"
-import InquiryStatusBadge from "@/app/admin/components/InquryStatusBadge"
-import InquiryStatusSelect from "../../../admin/components/InquiryStatusSelect"
+import InquiryStatusBadge from "@/app/admin/components/dashboard/InquryStatusBadge"
+import InquiryStatusSelect from "../../components/dashboard/InquiryStatusSelect"
 
 // types
 import type { InquiryDetailsPageProps } from "@/types/dashboard"

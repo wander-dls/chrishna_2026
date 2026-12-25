@@ -1,17 +1,17 @@
 
 "use client";
-import { useLoginForm } from "../auth/hooks/useLoginForm";
-import type { LoginFormProps } from "@/lib/auth";
-import logoVertical from "@/public/logos/chrishna-logo-stacked.svg"
+import { useLoginForm } from "../hooks/useLoginForm"
+import type { LoginFormProps } from "@/lib/auth"
+import logoVertical from "@/public/images/logos/chrishna-logo-stacked.svg"
 import Image from "next/image";
 
 // Icons
-import { Eye, EyeOff } from "lucide-react"
+import { Eye, EyeOff} from "lucide-react"
 
 // Shadcn
-import { Button } from "../ui/button";
-import { Input } from "../ui/input";
-import { Label } from "../ui/label";
+import { Button } from "../../../../components/ui/button";
+import { Input } from "../../../../components/ui/input";
+import { Label } from "../../../../components/ui/label";
 
 export default function LoginForm({ redirectTo = "/admin" }: LoginFormProps) {
   const {
@@ -72,10 +72,10 @@ export default function LoginForm({ redirectTo = "/admin" }: LoginFormProps) {
                         className="w-full"
                       />
                       <button
-                           type="button"
-                           onClick={handleShowPassword}
-                           aria-label={showPassword ? "Hide password" : "Show password"}
-                           className="absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground">
+                          type="button"
+                          onClick={handleShowPassword}
+                          aria-label={showPassword ? "Hide password" : "Show password"}
+                          className="absolute right-3 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground">
                         {showPassword ? (
                           <EyeOff className="h-4 w-4" />
                         ) : (
@@ -105,8 +105,15 @@ export default function LoginForm({ redirectTo = "/admin" }: LoginFormProps) {
         </section>
 
         {/* Right Panel */}
-        <section className="bg-chrishna-foreground">
+        <section className="flex items-center">
           {/* Photography and editorial content */}
+          <div>
+            <Image 
+              src="/images/placeholders/form/temp-form-pic.jpeg"
+              alt="Login Form Photo"
+              width={1024}
+              height={1024}/>
+          </div>
         </section>
     </main>
   )

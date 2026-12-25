@@ -1,3 +1,4 @@
+import { title } from "process"
 
 export const GALLERY_CONSTANTS = {
   grid: {
@@ -22,3 +23,17 @@ export const GALLERY_CONSTANTS = {
     closeLabel: "Close photo viewer",
   },
 } as const
+
+export const CATEGORY_EMPTY_STATE = {
+  eyebrow: "SOMETHING BEAUTIFUL IS IN THE MAKING",
+  title: " New Stories Are Coming.",
+  description: "We're preparing more moments and memories to share with you.",
+  secondDescription: "Please check back soon to explore our latest collection."
+}
+
+export const GALLERY_EMPTY_STATE = {
+  eyebrow: "COMING SOON",
+  title: "More Moments Are Coming.",
+  description: "We're preparing more photographs from this collection.",
+  secondDescription: "Please check back soon."
+}

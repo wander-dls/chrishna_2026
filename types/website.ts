@@ -1,3 +1,5 @@
+export const instant = false
+
 export interface SectionHeadingProps {
     eyebrow?: string
     title?: string

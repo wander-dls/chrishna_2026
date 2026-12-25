@@ -1,6 +1,15 @@
-function page() {
+import LoginForm from "@/app/admin/components/forms/LoginForm"
+
+import { AUTH_ROUTES } from "@/constants/auth"
+
+export default function LogingPage() {
+
+
   return (
-    <div>Login Page</div>
+    <section>
+      <div>
+        <LoginForm redirectTo={AUTH_ROUTES.ADMIN_DASHBOARD}/>
+      </div>
+    </section>
   )
 }
-export default page
